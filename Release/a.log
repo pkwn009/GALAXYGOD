@@ -1,0 +1,41 @@
+﻿C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(452,5): warning MSB8028: The intermediate directory (Release\) contains files shared from another project (A-Fix.vcxproj, a.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  imguimenu.cpp
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\IMGUI\imguimenu.cpp(32,59): warning C4244:  'argument': conversion from 'double' to 'float', possible loss of data
+  Source.cpp
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\IMGUI\imguimenu.cpp(7660,58): warning C4244:  'argument': conversion from 'float' to 'int', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\Class.h(56,1): warning C4927:  illegal conversion; more than one user-defined conversion has been implicitly applied
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\Class.h(56,1): message :  while calling the constructor 'D3DXMATRIX::D3DXMATRIX(const FLOAT *)'
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\Fix D3D\Include\d3dx9math.inl(744): message :  see declaration of 'D3DXMATRIX::D3DXMATRIX'
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\Class.h(128,23): warning C4018:  '>': signed/unsigned mismatch
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(19,11): warning C4927:  illegal conversion; more than one user-defined conversion has been implicitly applied
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(19,11): message :  while calling the constructor 'D3DXVECTOR3::D3DXVECTOR3(const FLOAT *)'
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\Fix D3D\Include\d3dx9math.inl(270): message :  see declaration of 'D3DXVECTOR3::D3DXVECTOR3'
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(41,11): warning C4927:  illegal conversion; more than one user-defined conversion has been implicitly applied
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(41,11): message :  while calling the constructor 'D3DXVECTOR3::D3DXVECTOR3(const FLOAT *)'
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\Fix D3D\Include\d3dx9math.inl(270): message :  see declaration of 'D3DXVECTOR3::D3DXVECTOR3'
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(100,25): warning C4244:  '=': conversion from 'float' to 'LONG', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(105,30): warning C4244:  '=': conversion from 'float' to 'LONG', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(113,25): warning C4244:  '=': conversion from 'float' to 'LONG', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(118,30): warning C4244:  '=': conversion from 'float' to 'LONG', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(142,45): warning C4244:  '=': conversion from 'DWORD' to 'float', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(143,46): warning C4244:  '=': conversion from 'DWORD' to 'float', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(164,22): warning C4018:  '<': signed/unsigned mismatch
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(279,21): warning C4018:  '<': signed/unsigned mismatch
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(344,37): warning C4244:  'argument': conversion from 'float' to 'int', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(344,24): warning C4244:  'argument': conversion from 'float' to 'int', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(352,54): warning C4244:  'argument': conversion from 'float' to 'int', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(352,40): warning C4244:  'argument': conversion from 'float' to 'int', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(362,63): warning C4244:  'argument': conversion from 'float' to 'int', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(362,41): warning C4244:  'argument': conversion from 'float' to 'int', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(373,55): warning C4244:  'argument': conversion from 'DWORD' to 'float', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(373,47): warning C4244:  'argument': conversion from 'DWORD' to 'float', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\EspPlayer.h(286,13): warning C4101:  'colESP': unreferenced local variable
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\Source.cpp(71,15): warning C4244:  '=': conversion from 'double' to 'float', possible loss of data
+D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\a\Source.cpp(73,15): warning C4244:  '=': conversion from 'double' to 'float', possible loss of data
+     Creating library D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\Release\1cs91zz.lib and object D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\Release\1cs91zz.exp
+  Generating code
+  161 of 1003 functions (16.1%) were compiled, the rest were copied from previous compilation.
+    5 functions were new in current compilation
+    26 functions had inline decision re-evaluated but remain unchanged
+  Finished generating code
+  a.vcxproj -> D:\บลาๆ สำหรับโปรแกรมเมอร์\ทำโปร\JIMARU ไม่อยากจะโม้\โปรเจคต่างๆ\Imgui\a\Release\1cs91zz.dll

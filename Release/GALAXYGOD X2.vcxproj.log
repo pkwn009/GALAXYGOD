@@ -1,0 +1,147 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(551,5): warning MSB8028: The intermediate directory (Release\) contains files shared from another project (A-Fix.vcxproj, a.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  imgui.cpp
+  imguimenu.cpp
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\IMGUI\imguimenu.cpp(32,59): warning C4244: 'argument': conversion from 'double' to 'float', possible loss of data
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\IMGUI\imguimenu.cpp(7751,58): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\IMGUI\imguimenu.cpp(7754,21): warning C4305: 'initializing': truncation from 'double' to 'float'
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\IMGUI\imguimenu.cpp(7766,38): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\IMGUI\imguimenu.cpp(7766,63): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+  imgui_draw.cpp
+  imgui_impl_dx9.cpp
+  Settings.cpp
+  Source.cpp
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\Class.h(60,21): warning C4927: illegal conversion; more than one user-defined conversion has been implicitly applied
+  (compiling source file 'Source.cpp')
+      C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\Class.h(60,21):
+      while calling the constructor 'D3DXMATRIX::D3DXMATRIX(const FLOAT *)'
+      C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\Fix+อินเจค\Fix\Fix\Include\d3dx9math.inl(744,13):
+      see declaration of 'D3DXMATRIX::D3DXMATRIX'
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\Class.h(175,23): warning C4018: '>': signed/unsigned mismatch
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(20,9): warning C4927: illegal conversion; more than one user-defined conversion has been implicitly applied
+  (compiling source file 'Source.cpp')
+      C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(20,9):
+      while calling the constructor 'D3DXVECTOR3::D3DXVECTOR3(const FLOAT *)'
+      C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\Fix+อินเจค\Fix\Fix\Include\d3dx9math.inl(270,14):
+      see declaration of 'D3DXVECTOR3::D3DXVECTOR3'
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(44,9): warning C4927: illegal conversion; more than one user-defined conversion has been implicitly applied
+  (compiling source file 'Source.cpp')
+      C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(44,9):
+      while calling the constructor 'D3DXVECTOR3::D3DXVECTOR3(const FLOAT *)'
+      C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\Fix+อินเจค\Fix\Fix\Include\d3dx9math.inl(270,14):
+      see declaration of 'D3DXVECTOR3::D3DXVECTOR3'
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(175,25): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(180,30): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(188,25): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(193,30): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(217,45): warning C4244: '=': conversion from 'DWORD' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(218,46): warning C4244: '=': conversion from 'DWORD' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(239,22): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(355,21): warning C4244: 'initializing': conversion from 'double' to 'long', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(372,21): warning C4018: '<': signed/unsigned mismatch
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(439,37): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(439,24): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(447,54): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(447,40): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(454,48): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(454,38): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(475,25): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(482,18): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(483,18): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(484,18): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(499,18): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(501,18): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(516,18): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(518,18): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(533,18): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(535,18): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(570,37): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(570,24): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(581,56): warning C4244: 'argument': conversion from 'DWORD' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(581,48): warning C4244: 'argument': conversion from 'DWORD' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(682,63): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(682,41): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(693,55): warning C4244: 'argument': conversion from 'DWORD' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(693,47): warning C4244: 'argument': conversion from 'DWORD' to 'float', possible loss of data
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(452,14): warning C4101: 'phealth': unreferenced local variable
+  (compiling source file 'Source.cpp')
+  
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\Source.cpp(110,15): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\Source.cpp(112,15): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+     Creating library C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\Release\1111111.lib and object C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\Release\1111111.exp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2\REDRAW.h(581): warning C4700: uninitialized local variable 'colESP' used
+  All 1025 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  GALAXYGOD X2.vcxproj.vcxproj -> C:\Users\USER\Downloads\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\GALAXYGOD X2 ByZelo_Clown +Fix+Dla+อินเจค\Release\1111111.dll

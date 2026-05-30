@@ -1,0 +1,52 @@
+﻿Build started 1/10/2561 19:46:00.
+     1>Project "C:\Users\Administrator\Desktop\New folder\a\a\a.vcxproj" on node 2 (build target(s)).
+     1>InitializeBuildStatus:
+         Touching "Debug\a.unsuccessfulbuild".
+       ClCompile:
+         C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\CL.exe /c /ZI /nologo /W3 /WX- /Od /Oy- /D WIN32 /D _DEBUG /D _WINDOWS /D _USRDLL /D A_EXPORTS /D _WINDLL /D _MBCS /Gm /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Fo"Debug\\" /Fd"Debug\vc100.pdb" /Gd /TP /analyze- /errorReport:prompt Source.cpp
+         Source.cpp
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(336): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(336): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(337): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(337): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(338): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(338): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(339): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(339): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(340): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(340): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(341): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(341): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(342): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(342): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(343): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(343): warning C4244: 'argument' : conversion from 'float' to 'INT', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\d3d.h(423): warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+     1>c:\users\administrator\desktop\new folder\a\a\class.h(143): warning C4927: illegal conversion; more than one user-defined conversion has been implicitly applied
+                 while calling the constructor 'D3DXMATRIX::D3DXMATRIX(const FLOAT *)'
+                 c:\program files (x86)\microsoft directx sdk (june 2010)\include\d3dx9math.h(316) : see declaration of 'D3DXMATRIX::D3DXMATRIX'
+     1>c:\users\administrator\desktop\new folder\a\a\class.h(224): warning C4018: '>' : signed/unsigned mismatch
+     1>c:\users\administrator\desktop\new folder\a\a\class.h(283): warning C4800: 'int' : forcing value to bool 'true' or 'false' (performance warning)
+     1>c:\users\administrator\desktop\new folder\a\a\drawobject.h(18): warning C4927: illegal conversion; more than one user-defined conversion has been implicitly applied
+                 while calling the constructor 'D3DXVECTOR3::D3DXVECTOR3(const FLOAT *)'
+                 c:\program files (x86)\microsoft directx sdk (june 2010)\include\d3dx9math.h(166) : see declaration of 'D3DXVECTOR3::D3DXVECTOR3'
+     1>c:\users\administrator\desktop\new folder\a\a\drawobject.h(40): warning C4927: illegal conversion; more than one user-defined conversion has been implicitly applied
+                 while calling the constructor 'D3DXVECTOR3::D3DXVECTOR3(const FLOAT *)'
+                 c:\program files (x86)\microsoft directx sdk (june 2010)\include\d3dx9math.h(166) : see declaration of 'D3DXVECTOR3::D3DXVECTOR3'
+     1>c:\users\administrator\desktop\new folder\a\a\drawobject.h(139): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\drawobject.h(139): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\drawobject.h(148): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\drawobject.h(148): warning C4244: 'argument' : conversion from 'float' to 'int', possible loss of data
+     1>c:\users\administrator\desktop\new folder\a\a\drawobject.h(99): warning C4101: 'colESP' : unreferenced local variable
+     1>c:\users\administrator\desktop\new folder\a\a\call.h(123): warning C4715: 'GetGameWorldPtr' : not all control paths return a value
+       ManifestResourceCompile:
+         C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\bin\rc.exe /nologo /fo"Debug\a.dll.embed.manifest.res" Debug\a_manifest.rc 
+       Link:
+         C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\link.exe /ERRORREPORT:PROMPT /OUT:"C:\Users\Administrator\Desktop\New folder\a\Debug\a.dll" /INCREMENTAL /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /ManifestFile:"Debug\a.dll.intermediate.manifest" /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /DEBUG /PDB:"C:\Users\Administrator\Desktop\New folder\a\Debug\a.pdb" /SUBSYSTEM:WINDOWS /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:"C:\Users\Administrator\Desktop\New folder\a\Debug\a.lib" /MACHINE:X86 /DLL Debug\a.dll.embed.manifest.res
+         Debug\Source.obj
+     1>LINK : fatal error LNK1123: failure during conversion to COFF: file invalid or corrupt
+     1>Done Building Project "C:\Users\Administrator\Desktop\New folder\a\a\a.vcxproj" (build target(s)) -- FAILED.
+
+Build FAILED.
+
+Time Elapsed 00:00:03.65
