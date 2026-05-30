@@ -17,8 +17,6 @@
 #include <winsock.h>
 #include <urlmon.h>
 #include <wininet.h>
-#include <Winternl.h>
-#include <wininet.h>
 #include <string>
 #include <tlhelp32.h>
 #include <shlwapi.h>
@@ -55,6 +53,11 @@ static int endTicks = GetTickCount() + 120 * 1000;
 static BOOL screenshot_taken = FALSE;
 
 #include "Address.h"
+
+// ===== AUTO OFFSET SCANNER INTEGRATION =====
+#include "OffsetScanner.h"
+#include "AutoDetect.h"
+#include "ScannerInit.h"
 
 #include "d3d.h"
 
@@ -96,7 +99,7 @@ bool RayCast(D3DXVECTOR3 position, D3DXVECTOR3 direction, float length, physx::P
 {
 	CPhysicsWorld* pPhysicsWorld = CPhysicsWorld::Singleton();
 	physx::PxSceneQueryFilterData& filterData = physx::PxSceneQueryFilterData(physx::PxSceneQueryFilterFlag::eSTATIC);
-	return pPhysicsWorld->m_pPXScene->raycastSingle(physx::PxVec3(position.x, position.y, position.z), physx::PxVec3(direction.x, direction.y, direction.z), length, physx::PxSceneQueryFlag::eIMPACT | physx::PxSceneQueryFlag::eNORMAL | physx::PxSceneQueryFlag::eDISTANCE, pRayHit, filterData);
+	return pPhysicsWorld->m_pPXScene->raycastSingle(physx::PxVec3(position.x, position.y, position.z), physx::PxVec3(direction.x, direction.y, direction.z), length, physx::PxSceneQueryFlag::eIMPACT |[...]
 }
 
 bool IsVisible(const D3DXVECTOR3& vPosition)
@@ -166,7 +169,7 @@ bool VisibleCheck(D3DXVECTOR3 Target, D3DXVECTOR3 me)
 	vCharacter.y = vLocal.y;
 	vCharacter.z = vLocal.z;
 
-	int ret = pPhysicsWorld->m_pPXScene->raycastSingle(physx::PxVec3(vCharacter.x, vCharacter.y, vCharacter.z), physx::PxVec3(vUnitDirection.x, vUnitDirection.y, vUnitDirection.z), 2000.0, physx::PxSceneQueryFlag::eIMPACT | physx::PxSceneQueryFlag::eNORMAL | physx::PxSceneQueryFlag::eDISTANCE, pRayHit, filterData, NULL, NULL);
+	int ret = pPhysicsWorld->m_pPXScene->raycastSingle(physx::PxVec3(vCharacter.x, vCharacter.y, vCharacter.z), physx::PxVec3(vUnitDirection.x, vUnitDirection.y, vUnitDirection.z), 2000.0, physx::Px[...]
 	float dist = GetDistance(Target, me);
 	if (pRayHit.distance < dist)
 	{
